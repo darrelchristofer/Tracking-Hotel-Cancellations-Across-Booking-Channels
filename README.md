@@ -2,7 +2,7 @@
 
 An end-to-end business intelligence portfolio project analyzing 119,390 bookings from two hotels in Portugal to find which booking channels lose the most stays to cancellations (July 2015 – August 2017).
 
-**Tools Used:** Python (pandas), SQL (Google BigQuery), Tableau
+**Tools Used:** Python (pandas), SQL (Google BigQuery), Power BI
 
 **Methods / Metrics:** Data Cleaning, Data Validation, Data Modeling (Star Schema), Data Mart, Descriptive Analysis, Dashboarding, Cancellation Rate, Lead Time, Average Daily Rate (ADR), Estimated Lost Room Value
 
