@@ -1,0 +1,19 @@
+issue,affected,action
+Arrival date split into 3 columns,3 columns,Combine into arrival_date
+Repeated rows without a booking ID,31994,"Keep, add is_repeated_row"
+Missing dates,0,No action needed
+Missing number of children,4,Fill with 0
+Missing countries,488,"Label as ""Unknown"""
+Empty agent,16340,"Keep empty, it means no agent"
+Almost empty column,company,Drop
+Undefined meal,1169,Change to SC (no meal)
+Undefined market segment,2,Drop
+"Country code ""CN""",1279,Change to CAN (our assumption)
+Bookings without guests,180,Drop
+Bookings without nights,645,Drop
+Unusual guest numbers,19,"Keep, guests are not used in the main metrics"
+Negative and extreme prices,2,Drop
+Prices of zero,1165,"Keep, the room value is 0"
+Unknown currency,1 column,Show money without a currency sign
+No-shows counted as cancelled,1193,"Keep, count as lost bookings"
+Number types,6 columns,"Integers for counts, 2 decimals for money"
