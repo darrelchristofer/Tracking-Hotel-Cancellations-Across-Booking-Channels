@@ -58,11 +58,11 @@ Final Dashboard:
  
 ### How the dashboard was made
  
-1. **Prepare the data.** Export `mart_channel_monthly` from BigQuery as a CSV file.
-2. **Choose the design.** Pick the questions, the main visual (two hotels), and three colors: gold `#CBA328`, brown `#5C5346` and ivory `#FFFFF0` (this can be changed based on the prompter)
-3. **Build with AI.** Give the prompt below to Claude, which writes the report as a Power BI project (`.pbip`), including the DAX measures.
+1. **Prepare the data.** Export mart_channel_monthly from BigQuery as a CSV file.
+2. **Choose the design.** Pick the questions, the main visual (two hotels), and three colors: gold #CBA328, brown #5C5346 and ivory #FFFFF0 (this can be changed based on the prompter)
+3. **Build with AI.** Give the prompt below to Claude, which writes the report as a Power BI project (.pbip), including the DAX measures.
 4. **Load the data.** Open the project in Power BI Desktop and click **Refresh**.
-5. **Check the numbers.** Compare the dashboard with the SQL results, then save it as a `.pbix` file.
+5. **Check the numbers.** Compare the dashboard with the SQL results, then save it as a .pbix file.
  
 <details>
 <summary><b>Prompt used to build the dashboard</b> (cleaned up into one prompt)</summary>
